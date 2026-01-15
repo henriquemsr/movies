@@ -32,7 +32,10 @@ Aplicação web moderna para explorar filmes, visualizar detalhes e gerenciar um
 - **SCSS**
 - **TMDB API**
 - **Git & GitHub**
-
+<img 
+    src="https://image.tmdb.org/t/p/original/8pjWz2lt29KyVGoq1mXYu6Br7dE.jpg"
+    width="900"
+  />
 
 ## 🔑 API TMDB
 
