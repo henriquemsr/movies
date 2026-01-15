@@ -33,14 +33,6 @@ Aplicação web moderna para explorar filmes, visualizar detalhes e gerenciar um
 - **TMDB API**
 - **Git & GitHub**
 
----
-
-## 📸 Preview
-
-> Em breve prints da aplicação 👀  
-*(adicione screenshots aqui para valorizar ainda mais seu portfólio)*
-
----
 
 ## 🔑 API TMDB
 
