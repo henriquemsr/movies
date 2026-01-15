@@ -1,0 +1,24 @@
+<div class="title">
+  <h1>Favoritos</h1>
+  <h1 (click)="goBack()">Voltar</h1>
+</div>
+
+<div class="movie">
+  @for(item of favorites(); track item.id){
+
+  <div class="wrap-movie">
+    <img [src]="'https://image.tmdb.org/t/p/w500' + item.poster_path" [alt]="item.title" />
+    <div class="items">
+      <div><mat-icon (click)="goMovie(item.id)">view_headline</mat-icon></div>
+      <div>
+       <div>
+        <mat-icon (click)="toggleFavorite(item)" [class.active]="isFavorite(item.id)">
+          favorite
+        </mat-icon>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  }
+</div>
